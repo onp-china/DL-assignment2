@@ -1,0 +1,11 @@
+# local env
+.venv/
+__pycache__/
+**/__pycache__/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*.pyc
+
+# os
+.DS_Store
+notebooks/Chap11/mnist1d_data.pkl
